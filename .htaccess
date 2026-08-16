@@ -1,0 +1,7 @@
+# Empeche l'acces direct aux dossiers sensibles depuis la racine du projet
+# (le point d'entree public reste uniquement le dossier /public)
+Options -Indexes
+
+<FilesMatch "\.(sql|env|log)$">
+    Require all denied
+</FilesMatch>

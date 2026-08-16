@@ -1,0 +1,6 @@
+/vendor/
+/uploads/pieces/*
+!/uploads/pieces/.gitkeep
+.env
+*.log
+.DS_Store

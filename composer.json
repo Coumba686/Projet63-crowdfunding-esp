@@ -1,0 +1,9 @@
+{
+    "name": "esp-dakar/gestion-contentieux",
+    "description": "Plateforme web de gestion du contentieux et des procedures judiciaires - Projet Master CCA",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "dompdf/dompdf": "^3.0"
+    }
+}
